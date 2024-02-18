@@ -4,7 +4,8 @@ Sometimes the images shown in this wiki may be borken. Of this happens, try refr
 
 <br>
 <div style='display: flex; justify-content: center'>
-<div>
-<span style='justify-self: "center" !important'>&copy; von Schappler 2024</span>
+<div style='text-align: center'>
+<p>This wiki and script was made by:</p>
+<span style=': "center" !important'>&copy; von Schappler 2024</span>
 </div>
 </div>
