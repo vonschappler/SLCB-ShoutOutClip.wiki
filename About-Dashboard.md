@@ -33,11 +33,7 @@ Clicking this button will open the Overlay playground used to customize the gene
 
    Use this to select the text styling for the overlay. Note that due to the way python and javascript detects fonts on your computer, some of the fonts you find on the playground **MAY NOT BE DISPLAYED HERE**.
 
-   In that case, select the closest font to your style and make the adjustments suggested [here](./Troubleshooting.md#the-selected-font-is-not-displayed-correctly-on-my-overlay) to make the final result look exactaly the same as from what was previewed on the **Overlay playground**.
-
-
-
-
+   In that case, select the closest font to your style and make the adjustments suggested [here](./Troubleshooting/#the-selected-font-is-not-displayed-correctly-on-my-overlay) to make the final result look exactaly the same as from what was previewed on the **Overlay playground**.
 
 #### Manage Casters:
 
