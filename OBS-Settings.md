@@ -1,8 +1,8 @@
-## OBS Settings:
+## Adding the overlay to OBS
 
 This set of instruction is going to help you on adding and setting **OBS** to use the script.
 
-### Adding the Overlay:
+### Step-by-step guide on how to add the overlay:
 
 Adding the overlay to use with this script works as adding any overlay on it. But in order to provide a better compatiblity between the script and **OBS**, it's adivised to follow the notes below.
 

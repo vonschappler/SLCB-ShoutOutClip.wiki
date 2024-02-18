@@ -1,45 +1,8 @@
-## About the dashboard:
-
-### Opening the dashboard:
-
-### Dashboard details:
-
-Whenever the **dashboard** is opened, no matter the way you chose to do so, a black window with some log actions will be displayed on screen. By any means close that window or the **dasbhboard** will be closed with it.
-
-When you open the dashboard for the first time, some default/basic settings are created for use with the script.
-
-The dashboard is formed by sections, as described below:
-
-#### Script Settings:
-
-#### Overlay Settings:
-
-This tab is used to provide a full customization of the overlay. There it's possible to manage the look and feel of the overlay displayed when a shout out is given to a channel/username.
-
-##### Overlay Playground:
-
-![Overlay playground](./images/overlay-playground.png)
-
-Clicking this button will open the Overlay playground used to customize the general appearance of the ShoutOut overlay. There you can change all the features for the presentation of the overlay before start applying them to the rest of the GUI.
-
-> **NOTE**:
-> It's highly advisible that before playing with the overlay settings in this section that you take some time to use and understand the playground, so it will make it easy to understand what each option changes on its appearance.
-
-##### General Settings:
-
-![Overlay general settings](./images/overlay-general.png)
-
-1. **Overlay font**:
-
-   Use this to select the text styling for the overlay. Note that due to the way python and javascript detects fonts on your computer, some of the fonts you find on the playground **MAY NOT BE DISPLAYED HERE**.
-
-   In that case, select the closest font to your style and make the adjustments suggested [here](./Troubleshooting/#the-selected-font-is-not-displayed-correctly-on-my-overlay) to make the final result look exactaly the same as from what was previewed on the **Overlay playground**.
-
-#### Manage Casters:
+## Manage Casters
 
 This tab is used to **add**, **edit** or delete casters to the script database.
 
-##### Add new caster:
+### Add new caster:
 
 ![Add new caster section](./images/add-caster.png)
 
@@ -76,7 +39,7 @@ This tab is used to **add**, **edit** or delete casters to the script database.
 
    Use this to cancel the changes made above, by clearning all the fields before it's saved to the script database
 
-##### Edit caster:
+### Edit caster:
 
 ![Edit caster section](./images/edit-caster.png)
 
@@ -107,7 +70,3 @@ This tab is used to **add**, **edit** or delete casters to the script database.
 7. **Delete caster**:
 
    Use this to remove permanently the selected caster from the script database
-
-#### About:
-
-This tab is used to display some basic and aditional information about the script.
