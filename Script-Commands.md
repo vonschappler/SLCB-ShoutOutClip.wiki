@@ -48,7 +48,25 @@ The commands are listed in alphabetic order:
 
    </details>
 
-2. !shoutdb
+2. **!shout_wc**
+
+   <details>
+
+   **Syntax**: `!shout_wc <channel>`
+
+   **Function**: Triggers manually a shoutout if desired to a specific channel specified by `<channel>`, while not displaying a clip of the advertised channel
+
+   **Usage**: Moderator and above
+
+   **Cooldown**: None
+
+   **User cooldown**: None
+
+   **Example of usage**: `!shout_wc von_schappler`
+
+   </details>
+
+3. !shoutdb
 
    <details>
 
@@ -66,7 +84,7 @@ The commands are listed in alphabetic order:
 
    </details>
 
-3. !shoutrst
+4. !shoutrst
 
     <details>
 
@@ -84,7 +102,7 @@ The commands are listed in alphabetic order:
 
     </details>
 
-4. !shouttest
+5. !shouttest
 
    <details>
 

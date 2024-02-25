@@ -56,6 +56,8 @@ To open the dashboard using Streamlabs Chatbot, you can either:
 2. **IF you have already imported and enabled the commands provided with the script to your Commands tab, just type the command `!shoutdb` on the bot's chat console tab**.
 </details>
 
+<hr>
+
 ### Dashboard details:
 
 Whenever the **dashboard** is opened, no matter the way you chose to do so, a black window with some log actions will be displayed on screen. By any means close that window or the **dashboard** will be closed with it.
@@ -79,3 +81,24 @@ This page allows you manage the saved casters on the script database, if there i
 #### About:
 
 This page displays some aditional information about the script.
+
+<hr>
+
+### Tips and tricks:
+
+1. Always remember to click on those buttons:
+
+   1. **Save Settings** on **Script settings** page to save any chages made before moving between pages
+   1. **Create Backup** on **Script settings** page to create a backup of the new saved settings if you wish to keep those settings saved and allow easy settings import whenever updating the script (in case your settings happen to be overwritten)
+   1. **Save Settings** on **Overlay settings** page to save any chages made before moving between pages
+   1. **Create Backup** on **Overlay settings** page to create a backup of the new saved settings if you wish to keep those settings saved and allow easy settings import whenever updating the script (in case your settings happen to be overwritten)
+
+2. After all necessary/desired changes are done to each of the pages, remember to **restart** the script on **Streamlabs chatbot** and to **refresh** the overlay added to **OBS**, before using the script.
+
+   Restarting the script can be done in two different ways:
+
+   1. Using the command **!shoutrst** on your **Twitch chat** or on **Console** tab on **Streamlabs Chatbot**
+
+   2. Enabling and disabling the script on **Scripts** tab on **Streamlabs Chatbot**
+
+3. If you try to restart the script while having the dashboard opened either by using the command **!shoutdb** or by clicking the button **Open dashboard** on **Streamlabs chatbot**, nothing will happen. The reason for this is explained [above](#opening-the-dashboard), under **Using Streamlabs Chatbot** section.

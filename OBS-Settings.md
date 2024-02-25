@@ -6,7 +6,7 @@ This set of instruction is going to help you on adding and setting **OBS** to us
 
 Adding the overlay to use with this script works as adding any overlay on it. But in order to provide a better compatiblity between the script and **OBS**, it's adivised to follow the notes below.
 
-**NOTE: Remember that the order how the applications _Streamlabs Chatbot_ and _OBS_ are opened may affect in the final result. _ALWAYS_ open the chatbot before opening OBS!**
+**NOTE: Remember that the order how the applications _Streamlabs Chatbot_ and _OBS_ are opened may affect in the final result. _ALWAYS_ open the chatbot before opening OBS, to prevent any issues with the overlay!**
 
 1. Right-click on the script name `[SLCB] ShoutOutClip` on the **Scripts** tab on **Streamlabs Chatbot** and select the option `Insert Api Key`
 2. Select the scene where you want to add the overlay
@@ -26,6 +26,9 @@ Adding the overlay to use with this script works as adding any overlay on it. Bu
    1. `Width` is set to your main screen witdh and `Height` is set to your main screen height (usually it's **1920 by 1080**)
       1. If you make use of wider screens, it's advised to set both width and height on the proportions indicated above.
    1. The option `Control audio via OBS` is chekced (optional)
+      > **NOTE**:
+      >
+      > If this option is selected, be sure to set the **Clip volume** option on [Overlay settings in details](./Dashboard-Overlay-Settings) set to **100%**.
    1. The option `Refresh browser scene when scene becomes active` is checked
    1. Everything else is set as default
 

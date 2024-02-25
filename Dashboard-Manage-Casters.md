@@ -23,13 +23,17 @@ This tab is used to **add**, **edit** or delete casters to the script database.
       1. **{url}** MUST be included on the message - this will be replaced on the message sent on chat by the caster's Twitch profile url.
       1. Always add spaces **BEFORE** and **AFTER** each of those parameters for safety, preventing any possible misleading information:
 
-      ```python
-      # Bad example of message - missing space after {url}:
-      Welcome {caster} which was playing {game} on {url}!
+         - Bad example of message - missing space after {url}:
 
-      # Good example of message - all required spaces are in place:
-      My friend {caster} - (check their page on {url} ) - was last saw playing {game} on their channel!
-      ```
+         ```
+         Welcome {caster} which was playing {game} on {url}!
+         ```
+
+         - Good example of message - all required spaces are in place:
+
+         ```
+         My friend {caster} - (check their page on {url} ) - was last saw playing {game} on their channel!
+         ```
 
 3. **Save caster**:
 
@@ -38,6 +42,8 @@ This tab is used to **add**, **edit** or delete casters to the script database.
 4. **Discard Changes**:
 
    Use this to cancel the changes made above, by clearning all the fields before it's saved to the script database
+
+<hr>
 
 ### Edit caster:
 

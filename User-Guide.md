@@ -28,12 +28,14 @@ This script allows any user to make advertisemens whitout needing to stop what t
 - Allow to you also automatically save a raider to the script database, so that saved raider will also be automatically advertised next time they show up on your stream. The automatic advertise will be triggered based on the same script settings defined on the **Dashboard**
 - Allow you to customize the overlay appearance based on how it was designed and the possible sections which can be customized
 - Allow you to edit a saved caster to change their curtom message, Twitch's username, enable or disable their automatic shoutout, etc.
+- Display basic information of the current played clip (if desired), with the clip title and the stream category name for when the clip was created
 
 #### What the script WON'T do:
 
-- Allow you to select which clip will be played during an advertisement (in case you desire to play any clips from the advertised user). The clip is seletect randomly from a list of the last created clips on the last year, thanks to a external API to create this list.
-- Allow you to prevent clips 'repetition'. Because those clips are collected via an external API and based on the last clips created on the last 365days, there is no way to control which clip will be used for the advertisement, meaning that sometimes, the same clip can be played.
-- Auto update the casters database in case of a saved user changes their user name on Twitch.
+- Allow you to select which clip will be played during an advertisement (in case you desire to play any clips from the advertised user). The clip is seletect randomly from a list of the last created clips on the last year, thanks to a external API to create this list
+- Allow you to prevent clips 'repetition'. Because those clips are collected via an external API and based on the last clips created on the last 365days, there is no way to control which clip will be used for the advertisement, meaning that sometimes, the same clip can be played
+- Auto update the casters database in case of a saved user changes their user name on Twitch
+- Allow to customize the default messages from the overlay
 
 <hr>
 
