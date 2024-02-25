@@ -44,7 +44,7 @@
        My friend {caster} was playing the awesome {game} ! Why not show some love and give them a follow so we can join the fun on {url} as weel!
       ```
 
-4. Shoutout message method:
+4. **Shoutout message method**:
 
    Use this option to set the chat behavior of the advertisement:
 
@@ -62,11 +62,11 @@
 
 ![Raider Settings](./images/script-raider.png)
 
-1. Send shoutout on chat when raided?
+1. **Send shoutout on chat when raided?**:
 
    Use this option to select of the script will advertise the last person to raid your channel.
 
-2. Minimum viewer to trigger shoutout on raids:
+2. **Minimum viewer to trigger shoutout on raids**:
 
    Use this option to set the minimum amount of viewers which need to raid your channel with the person - This parameter should NEVER be set to 0.
 
